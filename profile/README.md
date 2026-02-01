@@ -1,0 +1,21 @@
+﻿# Welcome to Future Gadget Templates 🧪
+
+Welcome to the official home of **Future Gadget Templates**. We provide a collection of standardized, ready-to-use templates designed to accelerate development and maintain consistency across various projects.
+
+## 🛠 Our Repositories
+
+| Repository                                                                                               | Description                                                                                                                                                                                                  |
+|:---------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [**Organization README**](https://github.com/FutureGadgetTemplates/.github)                              | A README to help anyone navigate the repositories in this organization                                                                                                                                       |
+| [**Base Website**](https://github.com/FutureGadgetTemplates/futuregadgettemplates.github.io)             | The Jekyll website to represent futuregadgettemplates.github.io                                                                                                                                              |
+| [**ECommerce 1**](https://github.com/FutureGadgetTemplates/Commerce1)                                    | A template for an ECommerce site. This is designed to use an external netlify service (Checkout Session) to create Stripe invoices. It is also designed to use Firebase for tracking users and order history |
+| [**Stripe Checkout Session**](https://github.com/FutureGadgetTemplates/NetlifyStripeCheckoutSessionTest) | Creates a serverless function to use in junction with ECommerce 1 to create stripe invoices.                                                                                                                 |
+| [**Resume 1**](https://github.com/FutureGadgetTemplates/Resume1)                                         | Creates a Jekyll website intended for showcases a resume.                                                                                                                                                    |
+| [**Blog 1**](https://github.com/FutureGadgetTemplates/Blog1)                                             | Creates a Jekyll website intended for a blog. Intended as a live site with entries intended to be added periodically.                                                                                        |
+| [**Course 1**](https://github.com/FutureGadgetTemplates/Course1)                                         | Creates a Jekyll website intended to serve as a course distribution site for free content.                                                                                                                   |
+| [**Portfolio 1**](https://github.com/FutureGadgetTemplates/Portfolio1)                                   | Creates a Jekyll website intended to serve as a free/public way to showcase the content and performance of an investment portfolio                                                                           |
+| [**Digital Garden**](https://github.com/FutureGadgetTemplates/DigitalGarden1)                            | Creates a Jekyll website intended to serve as an organized stream of information. Not necessarily a course but more organized than a blog.                                                                   |
+| [**Course 2**](https://github.com/FutureGadgetTemplates/Course2)                                         | A Template for a Jekyll site that uses a login, order details, and stripe to manage whether you have rights to view the contents of a course                                                                                                                |
+
+---
+*“The choice of Steins;Gate.”*
